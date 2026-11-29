@@ -1,0 +1,13 @@
+.git
+.gitignore
+.env
+.env.*
+*.log
+*.key
+*.pem
+*.dump
+*.sql
+__pycache__
+docs
+scripts
+README.md

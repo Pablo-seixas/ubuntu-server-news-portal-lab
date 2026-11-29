@@ -1,0 +1,15 @@
+services:
+  noticias:
+    build: .
+    image: pablo-noticias:1.0
+    init: true
+    restart: unless-stopped
+    mem_limit: 4g
+    pids_limit: 128
+    read_only: true
+    cap_drop:
+      - ALL
+    security_opt:
+      - no-new-privileges:true
+    ports:
+      - "127.0.0.1:8081:8080"
